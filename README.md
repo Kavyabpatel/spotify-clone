@@ -38,3 +38,12 @@ Spotify-Clone/
 ├── assets/
 │   ├── images/
 │   └── icons/
+
+# ⚙️ Installation and Setup
+
+Follow these steps to run the project on your system:
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/spotify-clone.git
